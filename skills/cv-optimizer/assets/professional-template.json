@@ -1,0 +1,17 @@
+{
+  "name": "Harvard bullet-point structure, professional adaptation",
+  "sources": [
+    "https://careerservices.fas.harvard.edu/resources/bullet-point-resume-template/",
+    "https://capd.mit.edu/resources/resumes/"
+  ],
+  "page_size": "A4",
+  "margin_points": 40,
+  "body_font_pdf": "Times-Roman",
+  "bold_font_pdf": "Times-Bold",
+  "body_font_docx": "Times New Roman",
+  "body_size": 11,
+  "leading": 14,
+  "name_size": 19,
+  "section_size": 11,
+  "section_order": ["summary", "experience", "skills", "projects", "education"]
+}

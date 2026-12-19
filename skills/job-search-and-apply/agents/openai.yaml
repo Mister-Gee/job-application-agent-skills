@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Search and Apply"
+  short_description: "Find jobs, tailor CVs and verify applications"
+  default_prompt: "Use $job-search-and-apply to find suitable jobs, optimize my full CV with $cv-optimizer and $write-human, and prepare or submit applications within my instructions."

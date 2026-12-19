@@ -1,0 +1,8 @@
+{
+  "name": "job-application-agent-skills",
+  "version": "0.1.0",
+  "description": "Cooperating skills for job discovery, CV tailoring and job applications",
+  "files": ["skills/**/*.md", "skills/**/*.py", "skills/**/*.json", "skills/**/*.yaml", "skills/**/*.txt", "SETUP.md"],
+  "license": "UNLICENSED",
+  "keywords": ["agent-skills", "codex", "claude", "cv", "jobs"]
+}

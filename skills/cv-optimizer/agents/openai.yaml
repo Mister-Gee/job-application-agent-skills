@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Optimizer"
+  short_description: "Tailor truthful CVs for job fit and ATS readability"
+  default_prompt: "Use $cv-optimizer to tailor my CV to this job description with ATS-readable formatting and a $write-human editing pass."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Human"
+  short_description: "Rewrite text with a specific human voice"
+  default_prompt: "Use $write-human to rewrite this so it sounds like a specific person wrote it."
